@@ -14,6 +14,8 @@ GA4, Google Tag Manager and Salesforce: **documentation checked; live installati
 
 [Broadcastwell's own dated record](https://app.broadcastwell.com/proof/broadcastwell) follows the same missing-source rules. Read its installation state and source limitations alongside the figures; it is not a claim that every part of the standard has been verified.
 
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+
 ## Validation
 
 Use Node.js 24 or later to run the included fixture checks:
